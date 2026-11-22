@@ -14,7 +14,7 @@ pipeline {
         stage('Khởi chạy Container') {
             steps {
                 sh 'docker rm -f web-app-container || true'
-                sh 'docker run -d -p 8080:80 --name web-app-container web-app-image'
+                sh 'docker run -d -p 8090:80 --name web-app-container web-app-image'
             }
         }
     }
